@@ -247,7 +247,7 @@ For automated test of the complete example using `bats` and `Terratest`, see [te
 | <a name="input_tls_ingress_cidr_blocks"></a> [tls\_ingress\_cidr\_blocks](#input\_tls\_ingress\_cidr\_blocks) | List of CIDR blocks to allow in TLS security group | `list(string)` | <pre>[<br/>  "0.0.0.0/0"<br/>]</pre> | no |
 | <a name="input_tls_ingress_prefix_list_ids"></a> [tls\_ingress\_prefix\_list\_ids](#input\_tls\_ingress\_prefix\_list\_ids) | List of prefix list IDs for allowing access to TLS ingress security group | `list(string)` | `[]` | no |
 | <a name="input_tls_port"></a> [tls\_port](#input\_tls\_port) | The port for the TLS listener | `number` | `443` | no |
-| <a name="input_tls_ssl_policy"></a> [tls\_ssl\_policy](#input\_tls\_ssl\_policy) | The name of the SSL Policy for the listener | `string` | `"ELBSecurityPolicy-2016-08"` | no |
+| <a name="input_tls_ssl_policy"></a> [tls\_ssl\_policy](#input\_tls\_ssl\_policy) | The name of the SSL Policy for the listener | `string` | `"ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09"` | no |
 | <a name="input_udp_enabled"></a> [udp\_enabled](#input\_udp\_enabled) | A boolean flag to enable/disable UDP listener | `bool` | `false` | no |
 | <a name="input_udp_port"></a> [udp\_port](#input\_udp\_port) | The port for the UDP listener | `number` | `53` | no |
 | <a name="input_vpc_id"></a> [vpc\_id](#input\_vpc\_id) | VPC ID to associate with NLB | `string` | n/a | yes |

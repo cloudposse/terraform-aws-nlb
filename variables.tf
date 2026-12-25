@@ -189,7 +189,7 @@ variable "tls_ingress_prefix_list_ids" {
 variable "tls_ssl_policy" {
   type        = string
   description = "The name of the SSL Policy for the listener"
-  default     = "ELBSecurityPolicy-2016-08"
+  default     = "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09"
 }
 
 variable "access_logs_prefix" {
